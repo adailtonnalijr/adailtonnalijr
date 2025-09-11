@@ -1,5 +1,14 @@
 ## Hi there 👋
 
+step by step 
+- get a video feed
+- run fire ai through it
+- optimize it, learn flaws
+- add an external camera and take 2 inputs
+- optimize
+- transfer project to jetson nano, and make it work there
+
+
 <!--
 **adailtonnalijr/adailtonnalijr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
