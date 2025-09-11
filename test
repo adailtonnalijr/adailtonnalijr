@@ -1,1 +1,32 @@
-# testing
+# importing libraries
+import cv2
+
+# Initialize the video capture from the default camera (usually 0 for built-in webcam on Mac)
+cap = cv2.VideoCapture(0)
+
+# Check if the camera opened successfully
+if not cap.isOpened():
+    print("Error: Could not open camera.")
+    exit()
+
+print("Camera feed started. Press 'q' to quit.")
+
+while True:
+    # Capture frame-by-frame
+    ret, frame = cap.read()
+    
+    # If frame is read correctly, display it
+    if ret:
+        # Display the resulting frame
+        cv2.imshow('Laptop Camera Feed', frame)
+        
+        # Break the loop if 'q' is pressed
+        if cv2.waitKey(1) & 0xFF == ord('q'):
+            break
+    else:
+        print("Error: Failed to capture frame.")
+        break
+
+# Release the capture and close windows
+cap.release()
+cv2.destroyAllWindows()
