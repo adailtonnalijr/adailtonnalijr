@@ -1,6 +1,5 @@
-## Hi there 👋
+## Process 👋
 
-step by step 
 - get a video feed
 - run fire ai through it
 - optimize it, learn flaws
